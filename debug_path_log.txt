@@ -2545,3 +2545,73 @@
 [2026-10-29 08:56:09] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
 [2026-10-29 08:56:09] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
 [2026-10-29 08:56:10] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-11-10 10:16:25] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-11-10 10:16:26] frozen=False
+[2026-11-10 10:16:26] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-11-10 10:16:27] sys._MEIPASS=None
+[2026-11-10 10:16:27] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-11-10 10:16:28] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-11-10 10:16:28] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-11-10 10:16:29] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-11-10 10:16:29] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-11-10 10:16:29] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:46:21] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:46:23] frozen=False
+[2026-12-02 16:46:23] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:46:24] sys._MEIPASS=None
+[2026-12-02 16:46:24] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:46:25] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:46:25] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:46:26] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:46:26] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:46:26] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:46:27] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:46:28] frozen=False
+[2026-12-02 16:46:28] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:46:29] sys._MEIPASS=None
+[2026-12-02 16:46:29] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:46:29] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:46:30] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:46:30] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:46:31] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:46:31] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:48:09] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:48:10] frozen=False
+[2026-12-02 16:48:11] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:48:11] sys._MEIPASS=None
+[2026-12-02 16:48:12] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:12] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:13] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:48:13] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:48:14] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:48:14] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:48:15] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:48:15] frozen=False
+[2026-12-02 16:48:16] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:48:16] sys._MEIPASS=None
+[2026-12-02 16:48:17] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:17] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:18] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:48:18] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:48:19] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:48:19] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:48:39] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:48:40] frozen=False
+[2026-12-02 16:48:41] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:48:41] sys._MEIPASS=None
+[2026-12-02 16:48:42] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:42] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:43] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:48:43] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:48:44] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:48:44] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat
+[2026-12-02 16:48:45] ===== INICIO DE LA APP (diagnostico de rutas) =====
+[2026-12-02 16:48:45] frozen=False
+[2026-12-02 16:48:46] sys.executable=C:\Proyectos\OFERTAS_prueba\.venv\Scripts\python.exe
+[2026-12-02 16:48:46] sys._MEIPASS=None
+[2026-12-02 16:48:46] os.getcwd()=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:47] PROJECT_DIR=C:\Proyectos\OFERTAS_prueba
+[2026-12-02 16:48:47] RUNTIME_DATA_DIR=C:/ProgramData/OFERTAS/data
+[2026-12-02 16:48:48] OFFER_ATTACHMENTS_DIR=//192.168.253.9/DIgitalizacion/01. DESARROLLO/OFERTAS SAVERA/data/offer_attachments
+[2026-12-02 16:48:48] IMPORTED_EMAIL_ATTACHMENTS_DIR=C:/ProgramData/OFERTAS/data/imported_email_attachments
+[2026-12-02 16:48:49] OFFER_CHAT_DIR=C:/ProgramData/OFERTAS/data\offer_chat

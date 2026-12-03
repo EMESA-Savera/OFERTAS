@@ -114,6 +114,7 @@ def resolve_storage_dir(env_name, default_path):
 
 class Config:
     SECRET_KEY = get_env_value("SESSION_SECRET", "SECRET_KEY", default="ofertas-dev-secret-key")
+    APP_NAME = get_env_value("APP_NAME", "APPLICATION_NAME", default="OFERTAS")
     APP_ENV = get_env_value("APP_ENV", "FLASK_ENV", default="development").lower()
     DEBUG = APP_ENV == "development"
     APP_PORT = int(get_env_value("PORT", "APP_PORT", default="3010"))
@@ -1987,6 +1988,52 @@ def persist_authenticated_user(user_data):
     session["user_id"] = user_data["id"]
     session["user_data"] = user_data
     session.permanent = True
+
+
+def record_successful_login_access(cursor, user_data):
+    user_id = user_data.get("id")
+    application_name = str(app.config.get("APP_NAME") or "").strip()
+    if user_id is None or not str(user_id).strip():
+        app.logger.error("No se pudo auditar el inicio de sesión: falta el identificador del usuario.")
+        return
+    if not application_name:
+        app.logger.error("No se pudo auditar el inicio de sesión: falta el nombre configurado de la aplicación.")
+        return
+
+    name = str(user_data.get("nombre") or "").strip() or None
+    operator_number = user_data.get("num_operario")
+    operator_number = str(operator_number).strip() if operator_number is not None else None
+    operator_number = operator_number or None
+
+    missing_fields = []
+    if name is None:
+        missing_fields.append("nombre")
+    if operator_number is None:
+        missing_fields.append("número de operario")
+    if missing_fields:
+        app.logger.warning(
+            "La auditoría de inicio de sesión guardará NULL en los campos ausentes: %s.",
+            ", ".join(missing_fields),
+        )
+
+    try:
+        cursor.execute(
+            """
+            INSERT INTO ofertas.registro_accesos (
+                usuario_id,
+                nombre_usuario,
+                num_operario,
+                aplicacion
+            )
+            VALUES (?, ?, ?, ?)
+            """,
+            (str(user_id), name, operator_number, application_name),
+        )
+    except Exception:
+        app.logger.exception(
+            "No se pudo registrar el inicio de sesión autenticado en ofertas.registro_accesos; "
+            "se mantiene el acceso para no interrumpir la autenticación."
+        )
 
 
 def refresh_authenticated_session_user():
@@ -5795,6 +5842,7 @@ def api_login():
             )
 
             persist_authenticated_user(user_data)
+            record_successful_login_access(cursor, user_data)
 
             return jsonify(user_data)
     except RuntimeError as exc:
@@ -5950,7 +5998,9 @@ def auth_outlook_callback():
                     session.pop("user_data", None)
                     return redirect(url_for("index", auth_error="No se ha encontrado tu usuario en general.usuarios para esta cuenta de Microsoft."))
 
-                persist_authenticated_user(build_authenticated_user_data(cursor, general_user))
+                user_data = build_authenticated_user_data(cursor, general_user)
+                persist_authenticated_user(user_data)
+                record_successful_login_access(cursor, user_data)
                 session["microsoft_profile"] = profile
         return redirect(redirect_target)
     except OutlookGraphError as exc:
