@@ -56,7 +56,7 @@ class AccessAuditTests(unittest.TestCase):
             )
 
         self.assertEqual(response.status_code, 200)
-        insert_calls = [call for call in cursor.execute.call_args_list if "INSERT INTO ofertas.registro_accesos" in call.args[0]]
+        insert_calls = [call for call in cursor.execute.call_args_list if "INSERT INTO dbo.RegistroAccesos" in call.args[0]]
         self.assertEqual(len(insert_calls), 1)
         self.assertIn("VALUES (?, ?, ?, ?)", insert_calls[0].args[0])
         self.assertEqual(insert_calls[0].args[1], ("41", "Ana Prueba", "12", "OFERTAS"))
@@ -75,7 +75,7 @@ class AccessAuditTests(unittest.TestCase):
             )
 
         self.assertEqual(response.status_code, 401)
-        self.assertFalse(any("INSERT INTO ofertas.registro_accesos" in call.args[0] for call in cursor.execute.call_args_list))
+        self.assertFalse(any("INSERT INTO dbo.RegistroAccesos" in call.args[0] for call in cursor.execute.call_args_list))
 
     def test_audit_write_error_does_not_block_password_login(self):
         cursor = MagicMock()
@@ -130,7 +130,7 @@ class AccessAuditTests(unittest.TestCase):
             response = client.get("/auth/outlook/callback?code=mock-code")
 
         self.assertEqual(response.status_code, 302)
-        insert_calls = [call for call in cursor.execute.call_args_list if "INSERT INTO ofertas.registro_accesos" in call.args[0]]
+        insert_calls = [call for call in cursor.execute.call_args_list if "INSERT INTO dbo.RegistroAccesos" in call.args[0]]
         self.assertEqual(len(insert_calls), 1)
         self.assertEqual(insert_calls[0].args[1], ("41", "Ana Prueba", "12", "OFERTAS"))
 

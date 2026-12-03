@@ -2019,11 +2019,11 @@ def record_successful_login_access(cursor, user_data):
     try:
         cursor.execute(
             """
-            INSERT INTO ofertas.registro_accesos (
-                usuario_id,
-                nombre_usuario,
-                num_operario,
-                aplicacion
+            INSERT INTO dbo.RegistroAccesos (
+                UsuarioId,
+                NombreUsuario,
+                NumOperario,
+                Aplicacion
             )
             VALUES (?, ?, ?, ?)
             """,
@@ -2031,7 +2031,7 @@ def record_successful_login_access(cursor, user_data):
         )
     except Exception:
         app.logger.exception(
-            "No se pudo registrar el inicio de sesión autenticado en ofertas.registro_accesos; "
+            "No se pudo registrar el inicio de sesión autenticado en dbo.RegistroAccesos; "
             "se mantiene el acceso para no interrumpir la autenticación."
         )
 
